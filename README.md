@@ -1,6 +1,6 @@
-# 🌍 GenAI + ESG Data Compliance Checker
+#  GenAI + ESG Data Compliance Checker
 
-## 📚 Table of Contents
+##  Table of Contents
 
 * [Project Overview](#project-overview)
 * [Features](#features)
@@ -22,7 +22,7 @@
 
 ---
 
-## 🧭 Project Overview
+## Project Overview
 
 The **GenAI + ESG Data Compliance Checker** is a powerful yet lightweight Streamlit application built for ESG professionals, analysts, and reporting teams. It helps validate ESG and sustainability disclosures using the **free-tier Google Gemini API** to:
 
@@ -35,26 +35,26 @@ All of this is designed for full development and deployment **inside VS Code** u
 
 ---
 
-## 🚀 Features
+##  Features
 
-### ✅ Flexible ESG Report Upload
+###  Flexible ESG Report Upload
 
 * Accepts structured ESG metrics in **CSV** format
 * Parses ESG KPIs & descriptions from **JSON** files
 * Allows **image uploads** (screenshot reports) for future OCR integration (placeholder for now)
 
-### 🧠 AI-Powered KPI Extraction & Classification
+### AI-Powered KPI Extraction & Classification
 
 * Extracts ESG metrics like GHG emissions, diversity %, energy usage
 * Classifies into **Environmental**, **Social**, or **Governance**
 * Flags missing or vague KPIs for review
 
-### 🌱 Greenwashing Detection
+###  Greenwashing Detection
 
-* Analyzes narratives for **vague, exaggerated, or unverifiable claims**
+* Analyses narratives for **vague, exaggerated, or unverifiable claims**
 * AI explains why certain phrases may be misleading or non-compliant
 
-### 📊 Compliance Benchmarking
+### Compliance Benchmarking
 
 * Benchmarks disclosures against:
 
@@ -63,12 +63,12 @@ All of this is designed for full development and deployment **inside VS Code** u
   * CSRD (Corporate Sustainability Reporting Directive)
 * Flags missing KPIs, wrong formats, and suggests improvements
 
-### 🧠 AI-Generated ESG Summary
+###  AI-Generated ESG Summary
 
 * One-click summary of the **entire analysis**
-* Prioritized recommendations from KPI analysis, compliance, and greenwashing detection
+* Prioritised recommendations from KPI analysis, compliance, and greenwashing detection
 
-### 📤 One-Click Reporting
+### One-Click Reporting
 
 * Export:
 
@@ -78,7 +78,7 @@ All of this is designed for full development and deployment **inside VS Code** u
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. **Upload Inputs**: JSON or CSV (and optionally screenshot)
 2. **Context Engine**: Converts uploaded files into AI-readable prompts
@@ -87,8 +87,8 @@ All of this is designed for full development and deployment **inside VS Code** u
    * Extract KPIs
    * Detect greenwashing
    * Benchmark standards
-   * Summarize findings
-4. **Streamlit UI** displays results, charts, explanations
+   * Summarise findings
+4. **Streamlit UI** displays results, charts, and explanations
 5. **Export Section** allows downloading full reports
 
 ---
@@ -107,7 +107,7 @@ All of this is designed for full development and deployment **inside VS Code** u
 | -------------- | --------------------------------------------- |
 | IDE            | VS Code                                       |
 | UI Framework   | Streamlit                                     |
-| AI Engine      | Google Gemini API (`gemini-1.5-flash-latest`) |
+| AI Engine      | Google Gemini API (`gemini-2.5-flash`) |
 | Data Handling  | Pandas, JSON                                  |
 | Charts         | Altair, Matplotlib, WordCloud                 |
 | API Auth       | `python-dotenv`                               |
@@ -167,11 +167,11 @@ pip install -r requirements.txt
 GEMINI_API_KEY="YOUR_API_KEY_HERE"
 ```
 
-> ⚠️ Do NOT commit `.env` to GitHub.
+>  Do NOT commit `.env` to GitHub.
 
 ---
 
-## ▶️ Running the Application
+## Running the Application
 
 ```bash
 streamlit run app.py
@@ -179,20 +179,20 @@ streamlit run app.py
 
 App launches at: [http://localhost:8501](http://localhost:8501)
 
-> **Note**: On free tier, you may hit quota (error 429). Retry after 1–24 hours or minimize repeated submissions.
+> **Note**: On the free tier, you may hit quota (error 429). Retry after 1–24 hours or minimise repeated submissions.
 
 ---
 
-## 📘 Usage Guide
+##  Usage Guide
 
-### 📥 Upload & Configure
+### Upload & Configure
 
 * Upload ESG JSON or screenshot
 * Upload CSV of raw metrics
 * Select compliance frameworks (GRI, SASB, CSRD)
 * Click **"Start ESG Analysis"**
 
-### ✅ Compliance & Insights
+### Compliance & Insights
 
 * View:
 
@@ -203,7 +203,7 @@ App launches at: [http://localhost:8501](http://localhost:8501)
   * Compliance benchmarking
   * Full AI-generated summary
 
-### 📤 Export Report
+### Export Report
 
 * **Download JSON** – All analysis data
 * **Download CSV** – Annotated KPIs
@@ -211,7 +211,7 @@ App launches at: [http://localhost:8501](http://localhost:8501)
 
 ---
 
-## 🧪 Sample Files (For Testing)
+## Sample Files (For Testing)
 
 ### `sample_esg_report.json`
 
@@ -256,14 +256,14 @@ esg-ai-checker/
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
-* ✅ Full OCR (with pytesseract)
-* 📊 Vision AI for chart audit
-* 🔍 Granular compliance check with KPIs from real databases
-* 📈 Time-series anomaly detection
-* 🧠 User feedback loop for prompt optimization
-* 🚀 One-click deployment to Streamlit Cloud
+* Full OCR (with pytesseract)
+* Vision AI for chart audit
+* Granular compliance check with KPIs from real databases
+* Time-series anomaly detection
+* User feedback loop for prompt optimisation
+*  One-click deployment to Streamlit Cloud
 
 ---
 
