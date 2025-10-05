@@ -1,0 +1,47 @@
+{
+  "organization": "GreenFuture Corp",
+  "reporting_period": "2023",
+  "narrative_summary": "GreenFuture Corp has made significant progress in renewable energy initiatives and carbon reduction. We strive to support sustainability across all business units.",
+  "descriptions": [
+    "Our operations aim to reduce GHG emissions by 30% by 2025.",
+    "We have increased the number of women in leadership roles by 15%.",
+    "We use recycled materials in over 70% of our packaging."
+  ],
+  "kpis": [
+    {
+      "name": "GHG Emissions Scope 1",
+      "value": "12000 tons",
+      "category": "Environmental",
+      "unit": "tons CO2e",
+      "description": "Direct emissions from company-owned sources."
+    },
+    {
+      "name": "Renewable Energy Usage",
+      "value": "65%",
+      "category": "Environmental",
+      "unit": "%",
+      "description": "Percentage of energy from renewable sources."
+    },
+    {
+      "name": "Board Diversity (Women)",
+      "value": "45%",
+      "category": "Social",
+      "unit": "%",
+      "description": "Proportion of women on the board of directors."
+    },
+    {
+      "name": "Employee Training Hours",
+      "value": "20",
+      "category": "Social",
+      "unit": "hours/employee",
+      "description": "Average annual training hours per employee."
+    },
+    {
+      "name": "Anti-Corruption Training",
+      "value": "100%",
+      "category": "Governance",
+      "unit": "%",
+      "description": "Percentage of staff trained on anti-corruption policies."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Metric,Value,Unit,Category
+GHG Emissions Scope 1,12500,tons CO2e,Environmental
+Renewable Energy Usage,63,%,Environmental
+Board Diversity (Women),43,%,Social
+Employee Training Hours,19.5,hours/employee,Social
+Anti-Corruption Training,100,%,Governance
+GHG Emissions Scope 2,8000,tons CO2e,Environmental
+Energy Consumption,150000,kWh,Environmental
+Water Withdrawal,30000,m3,Environmental

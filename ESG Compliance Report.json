@@ -1,0 +1,203 @@
+{
+  "timestamp": "2025-10-05T12:18:16.839357",
+  "extracted_esg_kpis": {
+    "extracted_kpis": [
+      {
+        "metric": "GHG Emissions Scope 1",
+        "value": "12000 tons",
+        "category": "Environmental",
+        "flag": "None",
+        "confidence": 5
+      },
+      {
+        "metric": "Renewable Energy Usage",
+        "value": "65%",
+        "category": "Environmental",
+        "flag": "None",
+        "confidence": 5
+      },
+      {
+        "metric": "Board Diversity (Women)",
+        "value": "45%",
+        "category": "Social",
+        "flag": "None",
+        "confidence": 5
+      },
+      {
+        "metric": "Employee Training Hours",
+        "value": "20 hours/employee",
+        "category": "Social",
+        "flag": "None",
+        "confidence": 5
+      },
+      {
+        "metric": "Anti-Corruption Training",
+        "value": "100%",
+        "category": "Governance",
+        "flag": "None",
+        "confidence": 5
+      },
+      {
+        "metric": "GHG Emissions Reduction Target",
+        "value": "30% by 2025",
+        "category": "Environmental",
+        "flag": "None",
+        "confidence": 4
+      },
+      {
+        "metric": "Recycled Materials in Packaging",
+        "value": "Over 70%",
+        "category": "Environmental",
+        "flag": "None",
+        "confidence": 5
+      },
+      {
+        "metric": "Women in Leadership Roles (Current %)",
+        "value": "N/A (Reported increase of 15%)",
+        "category": "Social",
+        "flag": "Missing (Current percentage and baseline)",
+        "confidence": 4
+      },
+      {
+        "metric": "GHG Emissions Scope 2",
+        "value": "N/A",
+        "category": "Environmental",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "GHG Emissions Scope 3",
+        "value": "N/A",
+        "category": "Environmental",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "Total Energy Consumption",
+        "value": "N/A",
+        "category": "Environmental",
+        "flag": "Missing",
+        "confidence": 4
+      },
+      {
+        "metric": "Water Usage (Withdrawal/Consumption)",
+        "value": "N/A",
+        "category": "Environmental",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "Waste Generation (Total & Diversion)",
+        "value": "N/A",
+        "category": "Environmental",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "Employee Turnover Rate",
+        "value": "N/A",
+        "category": "Social",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "Health & Safety Incident Rate (e.g., LTIFR)",
+        "value": "N/A",
+        "category": "Social",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "Customer/Employee Data Privacy Incidents",
+        "value": "N/A",
+        "category": "Social",
+        "flag": "Missing",
+        "confidence": 4
+      },
+      {
+        "metric": "Board Independence/Structure",
+        "value": "N/A",
+        "category": "Governance",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "Executive Compensation Structure",
+        "value": "N/A",
+        "category": "Governance",
+        "flag": "Missing",
+        "confidence": 5
+      },
+      {
+        "metric": "Whistleblower Protection Policy/Channels",
+        "value": "N/A",
+        "category": "Governance",
+        "flag": "Missing",
+        "confidence": 5
+      }
+    ],
+    "error": null
+  },
+  "greenwashing_flags": [
+    {
+      "flagged_text": "GreenFuture Corp has made significant progress in renewable energy initiatives and carbon reduction. We strive to support sustainability across all business units.",
+      "reason": "Uses vague language ('significant progress', 'strive to support') and lacks specific, quantifiable data, defined scope, or clear targets and timelines for initiatives or sustainability efforts."
+    }
+  ],
+  "compliance_report": {
+    "overall_alignment_percentage": 35,
+    "missing_kpis": [
+      "GHG Emissions Scope 2",
+      "GHG Emissions Scope 3",
+      "Total Energy Consumption",
+      "Water Usage (Withdrawal/Consumption)",
+      "Waste Generation (Total & Diversion)",
+      "Employee Turnover Rate",
+      "Health & Safety Incident Rate (e.g., LTIFR)",
+      "Customer/Employee Data Privacy Incidents",
+      "Board Independence/Structure",
+      "Executive Compensation Structure",
+      "Whistleblower Protection Policy/Channels"
+    ],
+    "non_aligned_formats": [
+      {
+        "metric": "Women in Leadership Roles (Current %)",
+        "issue": "Reported as an increase without current percentage or baseline, making absolute performance unclear and not fully quantitative as expected for a target."
+      }
+    ],
+    "suggestions": [
+      "For 'GHG Emissions Scope 2' and 'GHG Emissions Scope 3': Implement robust systems for collecting, calculating, and reporting Scope 2 (indirect energy emissions) and Scope 3 (value chain) emissions according to recognized standards (e.g., GHG Protocol), which are essential for CSRD.",
+      "For 'Total Energy Consumption': Establish comprehensive tracking systems to measure total energy consumed across all operations (electricity, heat, fuel, etc.) in standardized units (e.g., MWh, GJ).",
+      "For 'Water Usage (Withdrawal/Consumption)': Develop a system to monitor and report total water withdrawn from various sources and total water consumed (not returned to source) by location or operational unit.",
+      "For 'Waste Generation (Total & Diversion)': Implement a waste management tracking system to record total waste generated, waste diverted from landfill (recycled, composted), and waste sent to landfill, specifying units (e.g., tons).",
+      "For 'Employee Turnover Rate': Calculate and report the annual employee turnover rate, ideally broken down by relevant demographics (e.g., gender, age, region, job category) if material, to provide comprehensive insights.",
+      "For 'Health & Safety Incident Rate (e.g., LTIFR)': Systematically track and report key health and safety performance indicators such as Lost Time Injury Frequency Rate (LTIFR) or Total Recordable Incident Rate (TRIR), as per industry or local standards.",
+      "For 'Customer/Employee Data Privacy Incidents': Implement a robust incident management system to track and report the number and nature of confirmed data breaches involving customer or employee data, including remedial actions taken.",
+      "For 'Board Independence/Structure': Clearly disclose the proportion of independent directors on the board, details on board committees (e.g., audit, sustainability), and their respective responsibilities, aligning with best practice governance codes.",
+      "For 'Executive Compensation Structure': Provide transparent disclosure on executive remuneration, including components (base salary, bonuses, long-term incentives), and explicitly detail how it is linked to ESG performance metrics and targets.",
+      "For 'Whistleblower Protection Policy/Channels': Detail the company's whistleblower policy, the channels available for reporting concerns, and mechanisms in place to protect whistleblowers from retaliation, including anonymized reporting statistics if available.",
+      "For 'Women in Leadership Roles (Current %)': Report the absolute current percentage of women in leadership roles, clearly define what constitutes 'leadership roles,' and provide a specific baseline year for comparison to accurately demonstrate progress and set measurable targets."
+    ],
+    "alignment_notes": "The extracted metrics show partial alignment with CSRD requirements. While some key environmental (Scope 1, renewable energy), social (board diversity, training), and governance (anti-corruption) metrics are reported, there are significant gaps. Critical environmental data such as Scope 2 & 3 emissions, total energy, water, and waste are entirely missing. Core social metrics like employee turnover, health & safety, and data privacy are also absent. Governance reporting lacks details on board structure, executive compensation, and whistleblower mechanisms. One social metric ('Women in Leadership') is reported in an unclear and incomplete format. Overall, substantial effort is needed to collect and report a broader and more granular set of quantitative data across all ESG pillars to meet CSRD's comprehensive requirements.",
+    "error": null
+  },
+  "ai_summary": "Here is a concise, actionable summary of the ESG data validation, greenwashing detection, and compliance benchmarking results:\n\n---\n\n**ESG Performance Review: Key Findings and Improvement Priorities**\n\n**1. Overall Assessment**\nInitial review indicates significant deficiencies in the company's ESG reporting, with a low overall compliance alignment (35%) and a clear greenwashing flag. While basic raw data quality is sound, the scope of reported ESG metrics is critically incomplete, hindering transparent and credible disclosure.\n\n**2. Data Completeness & Quality**\n*   **Raw Data Integrity**: Basic checks confirm the integrity of the provided raw data (no missing values, duplicates, or data type inconsistencies in the initial dataset).\n*   **Reporting Scope Criticality**: Despite sound raw data, the range of reported ESG metrics is severely limited. Critical KPIs across all ESG pillars are entirely absent, including:\n    *   **Environmental**: GHG Emissions (Scope 2 & 3), Total Energy Consumption, Water Usage, and Waste Generation.\n    *   **Social**: Employee Turnover Rate, Health & Safety Incident Rate, and Customer/Employee Data Privacy Incidents.\n    *   **Governance**: Board Independence/Structure, Executive Compensation Structure, and Whistleblower Protection.\n*   **Format Issues**: One key social metric, \"Women in Leadership Roles,\" is reported inadequately, lacking current percentages or baselines for meaningful assessment.\n\n**3. Greenwashing Observations**\nA specific instance of potential greenwashing was identified. The flagged statement uses vague and unquantifiable language (\"significant progress,\" \"strive to support\") without specific data, defined scope, clear targets, or timelines. This indicates a risk of making broad claims without sufficient supporting evidence, which undermines credibility and trust.\n\n**4. Compliance Gaps & Recommendations**\n*   **Critical Missing KPIs**: The absence of foundational environmental data (Scope 2 & 3 GHG emissions, total energy, water, waste) represents a major compliance gap, especially for frameworks like CSRD. Similar critical gaps exist for core social metrics (employee turnover, H&S, data privacy) and governance metrics (board independence, executive compensation linkage to ESG, whistleblower policies).\n*   **Incomplete Reporting**: The 'Women in Leadership' metric must be reported quantitatively, including absolute current percentages and a clear baseline year to demonstrate and track progress effectively.\n*   **Actionable Recommendations (Summarized)**:\n    *   **Implement Robust Systems**: Establish comprehensive data collection, tracking, and reporting systems for all currently missing environmental, social, and governance KPIs.\n    *   **Adhere to Standards**: Ensure all data collection and reporting methodologies align with recognized industry standards and regulatory requirements (e.g., GHG Protocol for emissions, CSRD guidelines).\n    *   **Enhance Transparency**: For all reported metrics, provide full quantitative detail, including baselines and current absolute figures, for clear performance tracking and comparability.\n\n**5. Prioritized Next Steps**\n1.  **Establish Foundational Environmental Reporting (Immediate Priority)**: Implement robust systems to collect, calculate, and report GHG Emissions (Scope 2 & 3), Total Energy Consumption, Water Usage, and Waste Generation. This is crucial for environmental compliance and impact assessment.\n2.  **Develop Core Social & Governance Data Systems**: Prioritize tracking for Employee Turnover, Health & Safety Incident Rate, Data Privacy Incidents, Board Independence disclosures, Executive Compensation linkage to ESG performance, and formalize Whistleblower protection policy and reporting mechanisms.\n3.  **Mitigate Greenwashing Risks**: Conduct an immediate review of all public ESG communications to ensure claims are specific, measurable, achievable, relevant, and time-bound (SMART). Back all claims with verifiable data and clear targets.\n4.  **Refine Existing Metrics**: Correct the \"Women in Leadership\" reporting to include current absolute percentages, a clear definition of 'leadership roles,' and a specific baseline year for accurate progress tracking.\n5.  **Strategic ESG Data Framework Overhaul**: Given the extensive gaps and low alignment, undertake a comprehensive review and redesign of the company's overall ESG data collection, management, and reporting framework to ensure full compliance with relevant disclosure standards and best practices.",
+  "basic_raw_data_checks": {
+    "num_rows": 8,
+    "num_columns": 4,
+    "missing_values_per_column": {
+      "Metric": 0,
+      "Value": 0,
+      "Unit": 0,
+      "Category": 0
+    },
+    "duplicate_rows": 0,
+    "column_data_types": {
+      "Metric": "object",
+      "Value": "float64",
+      "Unit": "object",
+      "Category": "object"
+    },
+    "status": "Basic data checks passed."
+  }
+}

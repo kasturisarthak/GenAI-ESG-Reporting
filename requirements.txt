@@ -1,0 +1,11 @@
+streamlit
+pandas
+google-generativeai
+python-dotenv
+Pillow
+numpy
+altair
+matplotlib
+scikit-learn
+wordcloud
+pytesseract
